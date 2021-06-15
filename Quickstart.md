@@ -56,9 +56,9 @@ packages you need.
 
 ## viewser CLI
 
-Since you installed the `viewser` package in the `pip`
-command above, you now have access to the `viewser` cli, which can be useful
-for exploring available data, and downloading data outside of a python session.
+Since you installed the `viewser` package in the `pip` command above, you now
+have access to the `viewser` cli, which exposes the full range of viewser
+functionality.
 
 To see available commands, run
 ```
@@ -80,12 +80,11 @@ it.
 
 ## Scripts
 
-After installing the `viewser` package, you can of course also import it from
-python. In the `views_example_workspace` repo, there is a script called
-`queryset.py` which uses commands and data structures from the `viewser`
-package to define, publish and fetch a Queryset, which is saved to a file
-called out.parquet. For more information about how this works, check out
+It is also possible to import commands exposed by the viewser CLI, for use in
+scripts. In the `views_example_workspace` repo, there are several scripts that
+use commands and data structures from the `viewser` package to define, publish
+and fetch Querysets. For more information about how this works, check out
 [viewser basics](ViewserBasics).
 
-Run the script with `python queryset.py`, confirming that it outputs a parquet
+Run the script with `python country_month_queryset.py`, confirming that it outputs a parquet
 file called `out.parquet`.
