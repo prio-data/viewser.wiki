@@ -7,84 +7,79 @@ how to use virtualenv.
 
 ## Requirements
 
-For this tutorial, you need python3.8 installed, with virtualenv.
+To run the commands in this tutorial, you need the following programs in your PATH:
+```
+python >= 3.8 with virtualenv
+git >= 2.17.1
+docker >= 20.10.7
+```
 
-### Ubuntu
+### OSX instructions
+
+If you are on Mac, first install [Homebrew](https://brew.sh/). 
+
+Install python by running:
 
 ```
-sudo apt install python3.8 python3.8-venv
-```
-
-### OSX
-
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 brew install python@3.8
-pip3.8 install virtualenv
+python3.8 -m pip install virtualenv
 ```
 
-### Directory
+Install docker desktop by following [these instructions](https://docs.docker.com/desktop/mac/install/).
 
-You should also have a directory on your machine, which you can use to store
-projects. If you want to create such a directory, run:
+## Installing viewser 
 
-```
-mkdir -p $HOME/projects/views-projects/
-cd $HOME/projects/views-projects
-```
-
-After which you can copy-paste the rest of the snippets in this tutorial without having to worry about paths.
-
-## Getting the example workspace
-
-There is an example repo which demonstrates some basic views 3 capabilities. To get it, run
-```
-git clone https://github.com/prio-data/views_example_workspace
-cd views_example_workspace
-```
-
-Then, set up a virtual environment that you'll use to run the code:
+Viewser is a Python package that helps you interact with ViEWS 3 on the server.
+You install viewser, like any python package, by using pip. To set up an
+environment that you can use to install viewser, copy and paste the following
+code:
 
 ```
-python3.8 -m venv venv --prompt="views-example-workspace"
-pip install -r requirements.txt
+export $VENV_DIR="$HOME/.views/virtualenv"
+mkdir -p $VENV_DIR &&\ 
+python3.8 -m venv $VENV_DIR --prompt="views"
 ```
 
-Now your `python` command points to a python installation with all of the
-packages you need.  
+To activate the virtualenv, run this command:
 
-
-## viewser CLI
-
-Since you installed the `viewser` package in the `pip` command above, you now
-have access to the `viewser` cli, which exposes the full range of viewser
-functionality.
-
-To see available commands, run
 ```
-viewser --help
+source $HOME/.views/virtualenv/bin/activate
 ```
 
-To list available querysets, run
+You need to run this command whenever you open a new terminal window. When
+active, the virtualenv prepends `(views)` to your terminal prompt. Copy and run
+the above line if your prompt does not have the `(views)` prefix.  Confirm that
+you have activated the environment, and that the `python` command points to it,
+by running this command:
+
 ```
-viewser queryset list
+which python
 ```
 
-To fetch data for a queryset, run
+Which should output something like `/home/YOUR_NAME/.views/virtualenv/bin/python`.
+If it does, you can proceed to use pip to install viewser, like so:
+
 ```
-viewser queryset fetch {queryset name} {output file}
+python -m pip install viewser
 ```
 
-Each subcommand can be run with `--help` to show information about how to use
-it.
+Confirm that you have installed viewser by running this command:
 
-## Scripts
+```
+viewser --version
+```
 
-It is also possible to import commands exposed by the viewser CLI, for use in
-scripts. In the `views_example_workspace` repo, there are several scripts that
-use commands and data structures from the `viewser` package to define, publish
-and fetch Querysets. For more information about how this works, check out
-[viewser basics](ViewserBasics).
+Which should output a version number greater than or equal to 3.2.0. The
+viewser package is under development, and will be continuously updated. Ensure
+that you have the latest available version installed by running this command:
 
-Run the script with `python country_month_queryset.py`, confirming that it outputs a parquet
-file called `out.parquet`.
+```
+python -m pip install --upgrade viewser
+```
+
+## Next steps 
+
+`viewser` is now ready to use! Follow these learning resources in order to learn more about how to use viewser:
+
+* [ViEWS3 Example Notebook](https://www.github.com/prio-data/views3_demo_notebook)
+* [Queryset tutorial](QuerysetBasics)

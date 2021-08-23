@@ -22,11 +22,5 @@ how to use ViEWS 3 resources via viewser.
 * [Quickstart](Quickstart) - Get started using ViEWS
 * [Queryset basics](QuerysetBasics) - Basic viewser concepts
 
-The viewser package, and ViEWS 3 is being continuously updated. This means that
-it is always a good idea to update your environment whenever doing work. 
-
-To update viewser, run this command:
-
-```
-pip install --upgrade viewser
-```
+For an example workspace that shows how to work with viewser, see 
+[prio-data/views3_demo_notebook](https://github.com/prio-data/views3_demo_notebook).
