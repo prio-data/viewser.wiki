@@ -21,6 +21,7 @@ how to use ViEWS 3 resources via viewser.
 * [Introduction](Introduction) - What is viewser / ViEWS 3?
 * [Quickstart](Quickstart) - Get started using ViEWS
 * [Queryset basics](QuerysetBasics) - Basic viewser concepts
+* [Usage tips](UsageTips) - Tips for how to work with viewser
 
-For an example workspace that shows how to work with viewser, see 
+For an example workspace that shows how to work with viewser, see this repository:
 [prio-data/views3_demo_notebook](https://github.com/prio-data/views3_demo_notebook).

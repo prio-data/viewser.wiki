@@ -138,3 +138,12 @@ viewser transforms show $TRANSFORM_NAME
 Inspecting transforms is particularly useful, because you get information about
 what arguments are accepted by the transform, and which LOAs the transform is
 applicable to.
+
+## Next steps
+
+This tutorial has taught you how to write and download a queryset, the core
+functionality of ViEWS 3. Hopefully, the simple steps shown here have hinted to
+the creative potential that lies in combining data retrieval operations and
+transforms to create complex data useful for training models.
+
+For tips on how to work with ViEWS 3, see the [usage tips](UsageTips) page.

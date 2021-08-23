@@ -77,6 +77,24 @@ that you have the latest available version installed by running this command:
 python -m pip install --upgrade viewser
 ```
 
+## Configuring viewser
+
+You need to let viewser know where it can find the ViEWS 3 server which it will
+post data to and query for data. Viewser commands related to configuration can be access on the command line after installing viewser. For example, to see your current configuration, run this command:
+
+```
+viewser config list
+```
+
+The only value you _need_ to set is the `REMOTE_URL` value, which must point to
+an address that houses a ViEWS 3 server instance. Ask an administrator for the
+address, and then run this command, substituting `$YOUR_URL` with the address
+you got:
+
+```
+viewser config set REMOTE_URL $YOUR_URL
+```
+
 ## Next steps 
 
 `viewser` is now ready to use! Follow these learning resources in order to learn more about how to use viewser:
