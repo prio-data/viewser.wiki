@@ -16,23 +16,51 @@ docker >= 20.10.7
 
 ### OSX instructions
 
-If you are on Mac, first install [Homebrew](https://brew.sh/). 
+Most of you are using `conda` (either Anaconda or Miniconda, as that is the distribution mechanism that you are using in ViEWS since the beginning (*all of you* with laptops supplied from us are `conda` users).
 
-Install python by running:
+To test, type `conda version`. If you get a version number (e.g. `conda 4.10.1` follow the `conda` instructions below). If you get `command not found: conda` then we suggest you install `miniconda` or `anaconda`. 
+
+If you want to be fully free/open source-compliant, and can deal with not having pre-packaged software that is compatible for analytics (like `catboost` or `xgboost`) there are instructions on how to use Homebrew and venv below.
+
+#### Conda-based installation:
+
+Viewser is a Python package that helps you interact with ViEWS 3 on the server.
+You install viewser, like any python package, by using pip. To set up an
+environment that you can use to install viewser, copy and paste the following
+code:
+
+1. First create a clean `conda` environment: `conda create -n viewser python`.
+
+2. Activate the environment : `conda activate viewser` . Check the installation - your prompt should say something like `(viewser) USER@host$` or `(viewser) ➜ ` or something similar (i.e. containing `(viewser)`) in front of your prompt).
+
+3. Install those dependencies that other downstream packages may need from anaconda. This is because we want to maintain binary compatibility with modelling tools like `xgboost`. We do this like this: `conda install pyarrow pandas numpy marshmallow`
+
+4. Install `viewser` : `pip install viewser`. It will take care of remaining dependencies.
+
+5. If you want `jupyter` install it : `conda install jupyter`. If you want `jupyterlab` install that too: `conda install -c conda-forge jupyterlab`. 
+
+6. Configure your setup to use `views3` on `hermes`: `viewser config set REMOTE_URL 'http://views.pcr.uu.se/hermes'`
+
+7. Done.
+
+8. To update viewser, do this : `pip install --upgrade viewser`. It will check for updates and install them for you.
+
+Note that all instructions work equally well if using Mamba.
+
+#### Homebrew/VENV-based installation:
+
+This setup is only if you don't already have conda or mamba as your package manager for Python. If you do, mixing Conda and Brew Python is possible, but not generally a good idea (it ends being a venv inside a managed venv, leading to an _inception_ like feeling). But, if you don't want or like Conda, do this:
+
+You will first need to install install [Homebrew](https://brew.sh/). 
+
+Install Python 3.8 and bootstrap install virtualenv on top of it by running:
 
 ```
 brew install python@3.8
 python3.8 -m pip install virtualenv
 ```
 
-Install docker desktop by following [these instructions](https://docs.docker.com/desktop/mac/install/).
-
-## Installing viewser 
-
-Viewser is a Python package that helps you interact with ViEWS 3 on the server.
-You install viewser, like any python package, by using pip. To set up an
-environment that you can use to install viewser, copy and paste the following
-code:
+Now make a viewser virtual environment:
 
 ```
 export $VENV_DIR="$HOME/.views/virtualenv"
