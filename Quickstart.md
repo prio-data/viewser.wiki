@@ -47,6 +47,14 @@ code:
 
 Note that all instructions work equally well if using Mamba.
 
+**If you need to use the ingester** you can use the same `viewser` environment. You will need to :
+
+1. Get a hold of the ViEWS certificates. Contact _Mihai_ or _Remco_ about this.
+
+2. Install some dependencies using `conda` if you plan to use conda as your package manager : `conda install psycopg2 sqlalchemy`.
+
+3. Install the ingester : `conda install ingester3`. There is no configuration required for the default use-case.
+
 #### Homebrew/VENV-based installation:
 
 This setup is only if you don't already have conda or mamba as your package manager for Python. If you do, mixing Conda and Brew Python is possible, but not generally a good idea (it ends being a venv inside a managed venv, leading to an _inception_ like feeling). But, if you don't want or like Conda, do this:
