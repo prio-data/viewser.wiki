@@ -53,7 +53,7 @@ Note that all instructions work equally well if using Mamba.
 
 2. Install some dependencies using `conda` if you plan to use conda as your package manager : `conda install psycopg2 sqlalchemy`.
 
-3. Install the ingester : `conda install ingester3`. There is no configuration required for the default use-case.
+3. Install the ingester : `pip install ingester3`. There is no configuration required for the default use-case.
 
 #### Homebrew/VENV-based installation:
 
