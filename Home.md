@@ -26,15 +26,18 @@ packages in concert. Note that package names are written with a dash (`-`) on
 PyPi, and with an underscore (`_`) on github, due to differing naming
 conventions.
 
-* [viewser](Viewser) is the entrypoint for interacting with the ViEWS 3 cloud, which
-provides data for the ViEWS team.
-* [stepshift](Stepshift) implements the step-shifting algorithm used for
-  predictive modelling. 
-* [views-runs](https://github.com/prio-data/views_partitioning) provides helper classes for model run management
-* [views-partitioning](Partitioning) is used to partition data for training.
-* [views-transformation-library](Transformations) contains data transformation
-  functions available in ViEWS 3
-* [views-dataviz](DataViz) has functions for making maps and plots
+* [viewser](Viewser) is the entrypoint for interacting with the ViEWS 3 cloud,
+  which provides data for the ViEWS team.
+* [stepshift](https://github.com/prio-data/stepshift) implements the
+  step-shifting algorithm used for predictive modelling. 
+* [views-runs](https://github.com/prio-data/views_runs) provides helper classes
+  for model run management
+* [views-partitioning](https://github.com/prio-data/views_partitioning) is used
+  to partition data for training.
+* [views-transformation-library](https://github.com/prio-data/views_transformation_library)
+  contains data transformation functions available in ViEWS 3
+* [views-dataviz](https://github.com/prio-data/views_dataviz) has functions for
+  making maps and plots
 * [views-stepshift](Legacy) is a legacy package containing the reference
   implementation of the stepshifting algorithm
 
@@ -42,7 +45,7 @@ provides data for the ViEWS team.
 
 A pre-packaged docker image is also provided. This environment works as a
 common baseline environment for running notebooks, and contains a Jupyter
-environment with all relevant packages pre-installed. 
+environment with [all relevant packages](https://github.com/prio-data/viewserspace/blob/master/requirements.txt) pre-installed. 
 
 To run a notebook server with this image, run the command:
 ```

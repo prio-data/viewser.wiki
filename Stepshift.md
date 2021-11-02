@@ -29,6 +29,20 @@ from stepshift.views import StepshiftedModels
 mdl = StepshiftedModels(LogisticRegression(),[1,2,3,4,5,6,7,8],"outcome")
 ```
 
+This model(s) object can subsequently be fitted to a 
+[time-unit indexed](DataConventions) pandas dataframe, like so:
+
+```
+# In this example, the train partition is comprised of time units 1:100 
+mdl.fit(dataframe.loc[1:100,:])
+```
+
+Similarly, model outputs are produced by using the `.predict` method
+
+```
+predictions = mdl.predict(dataframe.loc[101:150,:])
+```
+
 ## References
 
 * Hegre H, Bell C, Colaresi M, et al. ViEWS2020: Revising and evaluating the ViEWS political Violence Early-Warning System. Journal of Peace Research. 2021;58(3):599-611. doi:10.1177/0022343320962157
