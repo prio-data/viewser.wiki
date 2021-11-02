@@ -10,11 +10,43 @@ To open this wiki in a browser window from the terminal, run:
 viewser help wiki
 ```
 
+## Conventions
+
+ViEWS 3 relies on several conventions for data and naming, to make exchange and
+interoperation between packages easier:
+
+* [data conventions](DataConventions)
+* [naming conventions](NamingConventions)
+
 ## Packages
+
+Documentation is provided for each of the constituent ViEWS 3 packages.
+Notebooks are also available, which show complete workflows using the various
+packages in concert. Note that package names are written with a dash (`-`) on
+PyPi, and with an underscore (`_`) on github, due to differing naming
+conventions.
 
 * [viewser](Viewser) is the entrypoint for interacting with the ViEWS 3 cloud, which
 provides data for the ViEWS team.
 * [stepshift](Stepshift) implements the step-shifting algorithm used for
   predictive modelling. 
-* [views_runs](Runs) provides helper classes for model run management
-* [views_partitioning](Partitioning) is used to partition data for training.
+* [views-runs](Runs) provides helper classes for model run management
+* [views-partitioning](Partitioning) is used to partition data for training.
+* [views-transformation-library](Transformations) contains data transformation
+  functions available in ViEWS 3
+* [views-dataviz](DataViz) has functions for making maps and plots
+* [views-stepshift](Legacy) is a legacy package containing the reference
+  implementation of the stepshifting algorithm
+
+## Viewserspace 
+
+A pre-packaged docker image is also provided. This environment works as a
+common baseline environment for running notebooks, and contains a Jupyter
+environment with all relevant packages pre-installed. 
+
+To run a notebook server with this image, run the command:
+```
+viewser notebooks run
+```
+
+This downloads and launches the image.
