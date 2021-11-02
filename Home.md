@@ -30,7 +30,7 @@ conventions.
 provides data for the ViEWS team.
 * [stepshift](Stepshift) implements the step-shifting algorithm used for
   predictive modelling. 
-* [views-runs](Runs) provides helper classes for model run management
+* [views-runs](https://github.com/prio-data/views_partitioning) provides helper classes for model run management
 * [views-partitioning](Partitioning) is used to partition data for training.
 * [views-transformation-library](Transformations) contains data transformation
   functions available in ViEWS 3
