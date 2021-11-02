@@ -28,7 +28,7 @@ conventions.
 
 * [viewser](Viewser) is the entrypoint for interacting with the ViEWS 3 cloud,
   which provides data for the ViEWS team.
-* [stepshift](https://github.com/prio-data/stepshift) implements the
+* [stepshift](Stepshift) implements the
   step-shifting algorithm used for predictive modelling. 
 * [views-runs](https://github.com/prio-data/views_runs) provides helper classes
   for model run management
