@@ -28,3 +28,16 @@ countries.
 
                        ...
 ```
+
+Data with this indexing scheme is returned by `viewser`, and is expected by
+most ViEWS 3 tools, including `stepshift.views.StepshiftedModels` and
+`views_partitioning.DataPartitioner`.
+
+To create a mock dataset with this kind of indexing scheme, you can set a multiindex like so:
+
+```
+import pandas as pd
+import numpy as np
+
+data = pd.DataFrame(np.zeros((1024,1)), index = pd.MultiIndex.from_product((range(32), range(32))))
+```
