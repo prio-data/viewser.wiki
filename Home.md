@@ -10,6 +10,12 @@ To open this wiki in a browser window from the terminal, run:
 viewser help wiki
 ```
 
+## Common tasks
+
+* [Getting data](GettingData): How to retrieve data from views3
+* [Defining data](QuerysetBasics): How to define new querysets
+* [Model object storage](ModelObjects): How to store and retrieve trained models
+
 ## Conventions
 
 ViEWS 3 relies on several conventions for data and naming, to make exchange and
