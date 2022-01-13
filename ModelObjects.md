@@ -48,7 +48,8 @@ metadata = {"author": "testuser", "training_date": datetime.now()}
 store = storage.Storage()
 
 # Store a model object (type Any) and its metadata (type JsonSerializeable)
-store.store("my-model", my_model, metadata)
+# The overwrite parameter determines whether or not an existing file would be replaced.
+store.store("my-model", my_model, metadata, overwrite = False)
 
 # Fetch a model object
 
