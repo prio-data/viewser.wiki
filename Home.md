@@ -23,6 +23,7 @@ interoperation between packages easier:
 
 * [data conventions](DataConventions)
 * [naming conventions](NamingConventions)
+* [time partitioning conventions](TimePartitioning)
 
 ## Packages
 
