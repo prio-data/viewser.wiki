@@ -73,3 +73,28 @@ The following values are mandated by the `ModelMetadata` object:
 
 As shown above, these values are provided when instantiating a new
 ModelMetadata.
+
+# Run Management
+
+The `runs` mentioned above are managed through the `ViewsMetadata` system from the `views-forecasts` package, and solely referenced by the `ModelObjects` system. To add runs, you will need this package installed and loaded, instructions available here: https://github.com/UppsalaConflictDataProgram/views_forecasts/blob/master/PredictionsDocs.ipynb
+
+Import the package like this:
+
+`from views_forecasts.extensions import *`
+
+To see what runs are available in the system, run:
+
+`ViewsMetadata().get_runs()`
+
+To add a new run, run:
+
+`ViewsMetadata().new_run(name : str, description : str, min_month : Union[int,None], max_month : Union[int,None])`
+
+where : 
+
+* `name` is the name of the run (e.g. `escwa_2021_01`).
+* `description` is a human legible text field. It can be arbitrarily long
+* `min_month` is the expected first month that should be present in all predictions generated as part of that run.
+* `max_month` is the expected last month that should be extant in all predictions generated as part of that run.
+
+The min_month and max_month are not used right now, and they are thought as time annotations for own use, not strict constraints enforced through the system.
