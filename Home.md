@@ -108,7 +108,6 @@ Follow the links below for guides to creating querysets and fetching data.
 * [Defining data](QuerysetBasics): How to define new querysets
 * [Getting data](GettingData): How to retrieve data from the views3 service
 * [[Drift Detection]]: Detecting possible anomalies in data retrieved through viewser
-* [Model object storage](ModelObjects): How to store and retrieve trained models
 
 ## Conventions
 
