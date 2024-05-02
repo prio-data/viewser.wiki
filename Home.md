@@ -126,29 +126,11 @@ conventions.
 
 * [viewser](Viewser) is the entrypoint for interacting with the ViEWS 3 cloud,
   which provides data for the ViEWS team.
+* [views-transformation-library](https://github.com/prio-data/views_transformation_library)
+  contains data transformation functions available in viewser
 * [views-runs](https://github.com/prio-data/views_runs) provides helper classes
-  for model run management
-
+  for model run management (**soon to be deprecated**)
 * [stepshift](Stepshift) implements the
   step-shifting algorithm used for predictive modelling. 
 * [views-partitioning](https://github.com/prio-data/views_partitioning) is used
   to partition data for training.
-* [views-transformation-library](https://github.com/prio-data/views_transformation_library)
-  contains data transformation functions available in ViEWS 3
-* [views-dataviz](https://github.com/prio-data/views_dataviz) has functions for
-  making maps and plots
-* [views-stepshift](Legacy) is a legacy package containing the reference
-  implementation of the stepshifting algorithm
-
-## Viewserspace 
-
-A pre-packaged docker image is also provided. This environment works as a
-common baseline environment for running notebooks, and contains a Jupyter
-environment with [all relevant packages](https://github.com/prio-data/viewserspace/blob/master/requirements.txt) pre-installed. 
-
-To run a notebook server with this image, run the command:
-```
-viewser notebooks run
-```
-
-This downloads and launches the image.
