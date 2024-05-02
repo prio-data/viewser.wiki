@@ -115,8 +115,6 @@ ViEWS 3 relies on several conventions for data and naming, to make exchange and
 interoperation between packages easier:
 
 * [data conventions](DataConventions)
-* [naming conventions](NamingConventions)
-* [time partitioning conventions](TimePartitioning)
 
 ## Packages
 
