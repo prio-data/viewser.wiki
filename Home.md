@@ -109,8 +109,8 @@ Follow the links below for guides to creating querysets and fetching data.
 
 ## Common tasks
 
-* [Defining data](QuerysetBasics): How to define new querysets
-* [Getting data](GettingData): How to retrieve data from the views3 service
+* [[Queryset Basics]]: How to define new querysets
+* [[Getting Data]]: How to retrieve data from the views3 service
 * [[Drift Detection]]: Detecting possible anomalies in data retrieved through viewser
 
 ## Conventions
@@ -118,7 +118,7 @@ Follow the links below for guides to creating querysets and fetching data.
 ViEWS 3 relies on several conventions for data and naming, to make exchange and
 interoperation between packages easier:
 
-* [data conventions](DataConventions)
+* [[Data Conventions]]
 
 ## Packages
 
