@@ -4,7 +4,7 @@ This wiki contains documentation for **viewser** for versions 6.0.0 and above. M
 
 **Older versions of viewser (<6.0.0) retrieve data from a source which is no longer maintained, and these versions can no longer be used - previous users who wish to continue to use the service should upgrade to the laters version of viewser (see below).**
 
-viewser is a software client enabling users to fetch and transform raw data from the views3 database. It communicates with a service running on a remote server, which bears all the computational load, relieving users' machines. Communication is by a simple polling model, whereby the client keeps pinging the service until it receives either an error message, or the requested data.
+viewser is a software client enabling users to fetch and transform raw data from the views3 database. It communicates with a service running on a remote server, which bears all the computational load, relieving users' machines. Communication is by a simple polling model, whereby the client keeps pinging the service until it receives either an error message, or the requested data. In the meantime, the service returns status messages giving users' some idea of how much longer they need to wait for their data.
 
 Users retrieve data [declaratively](https://en.wikipedia.org/wiki/Declarative_programming), meaning that they do not need to worry about the various lower-level processes needed to produce a certain dataset. The package allows users to simply state what they want in a straightforward fashion that the data service understands, and requests are fulfilled on the fly, while being cached in case they are needed again.
 
