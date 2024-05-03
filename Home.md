@@ -2,7 +2,11 @@
 
 This wiki contains documentation for **viewser** for versions 6.0.0 and above. Much of what follows can also be found in the README.md file in the root directory of this repository.
 
-viewser is a software client enabling users to fetch and transform raw data from the views3 database. Older versions of viewser (<6.0.0) retrieve data from a source which is no longer maintained, and these versions can no longer be used - previous users who wish to continue to use the service should upgrade to the laters version of viewser (see below).
+**Older versions of viewser (<6.0.0) retrieve data from a source which is no longer maintained, and these versions can no longer be used - previous users who wish to continue to use the service should upgrade to the laters version of viewser (see below).**
+
+viewser is a software client enabling users to fetch and transform raw data from the views3 database. 
+
+ViEWS 3 lets users retrieve data [declaratively](https://en.wikipedia.org/wiki/Declarative_programming), meaning that users don't have to perform or even understand the various lower-level processes needed to produce a certain dataset. The package allows users to simply state what they want in a fashion that the data service understands, and users' requests are fulfilled on the fly.
 
 # Installing viewser 6++
 
