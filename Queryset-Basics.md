@@ -97,12 +97,6 @@ queryset = (Queryset("example_queryset","country_month")
       )
 ```
 
-This queryset, when posted to ViEWS 3 and subsequently retrieved, would produce
-a dataset with a single column, containing values for the database column
-`ged_best_ns`, transformed by the function `ops.gte` with the parameter `"25"`.
-This would result in a dummy-transformed column of monthly conflict death sums,
-with a threshold of 25.
-
 ### Transforms
 
 Any queryset column may specify an arbitrary number of transforms to be done to the raw data *after* any necessary aggregation/disaggregation has been done.
