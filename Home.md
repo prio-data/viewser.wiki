@@ -10,6 +10,8 @@ Users retrieve data [declaratively](https://en.wikipedia.org/wiki/Declarative_pr
 
 # Installing viewser 6++
 
+The following is a brief Quickstart guide - detailed instructions can be found at [[Detailed installation instructions]].
+
 viewser is a Python package publicly available via pip. It was developed for Apple and Linux platforms and has **not been tested to any degree on Windows**.
 
 It is **very strongly recommended that viewser be installed in a dedicated conda environment**. 
