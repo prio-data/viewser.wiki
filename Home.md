@@ -91,7 +91,7 @@ with `<loa>` being one of ['any', 'country_month', 'priogrid_month', 'priogrid_y
 
 Show docstring for a particular transform:
 
-`viewser transforms show <transform-name>`
+`viewser transform show <transform-name>`
 
 List querysets stored in the queryset database:
 
