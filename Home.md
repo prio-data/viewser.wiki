@@ -2,19 +2,17 @@
 
 This wiki contains documentation for **viewser** for versions 6.0.0 and above. Much of what follows can also be found in the README.md file in the root directory of this repository.
 
-**Older versions of viewser (<6.0.0) retrieve data from a source which is no longer maintained, and these versions can no longer be used - previous users who wish to continue to use the service should upgrade to the laters version of viewser (see below).**
+**Older versions of viewser (<6.0.0) retrieve data from a source which is no longer maintained, and these versions can no longer be used - previous users who wish to continue to use the service should upgrade to the latest version of viewser (see below).**
 
 # Basic concepts
 
 The viewser package is a client which interacts via an https connection with a remote service, usually known as views3, currently hosted at the Peace Research Institute of Oslo (PRIO).
 
-views3 has an actively maintained Postgres database containing of order 10 000 features of various kinds (e.g. conflict, economic, developmental, environmental) defined at one of two main temporal levels of analysis (month, year) and one of two main spatial levels of analysis (country, priogrid). 
-
-The database is actively maintained, with several features being updated on monthly timescales.
+views3 has an actively maintained Postgres database containing of order 10 000 features of various kinds (e.g. conflict, economic, developmental, environmental) mostly defined at one of two main temporal levels of analysis (month, year) and one of two main spatial levels of analysis (country, priogrid). Most features are regularly updated, some (e.g UCDP GED) on monthly timescales.
 
 The viewser client allows users to fetch raw data from the database and apply a wide variety of mathematical transforms to each feature.
 
-It communicates with a service running on a remote server, which bears all the computational load, relieving users' machines. Communication is by a simple polling model, whereby the client keeps pinging the service until it receives either an error message, or the requested data. In the meantime, the service returns status messages giving users' some idea of how much longer they need to wait for their data.
+It communicates with a service running on a remote server, which bears all the computational load, thereby relieving users' machines. Communication is by a simple polling model: the client keeps pinging the service until it receives either an error message, or the requested data. In the meantime, the service returns status messages giving users' some idea of how much longer they need to wait for their data.
 
 Users define what data and which transforms (which can be arbitrarily chained) they require using a Python class called a Queryset, which makes the specification of the requested dataset [declarative](https://en.wikipedia.org/wiki/Declarative_programming) - users do not need to worry about the various lower-level processes needed to produce a certain dataset. In particular, any aggregation or disaggregation between different levels of analysis is performed automatically. The package allows users to simply state what they want in a straightforward fashion that the data service understands, and requests are fulfilled on the fly, while being cached in case they are needed again.
 
